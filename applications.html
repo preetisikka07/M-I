@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Applications — Micron Industrial Fabrics</title>
+  <meta name="description" content="Industries served by Micron Industrial Fabrics: Pharmaceuticals, Chemicals, Cement, Food & Beverage, Power & Energy, and Water Treatment." />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/cropped-logo-4-192x192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo-link" aria-label="Micron Industrial Fabrics Home">
+        <img src="assets/images/logo-4.png" alt="Micron Industrial Fabrics Logo" class="logo-img" />
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="applications.html" class="active">Applications</a></li>
+          <li><a href="contact.html" class="btn btn-primary btn-sm">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="industries section-pad bg-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Applications</span>
+          <h2>Some of the Industries That We Serve</h2>
+          <p>Select an industry below to explore recommended filtration fabrics and engineered solutions.</p>
+        </div>
+
+        <div class="app-explorer">
+          <div class="app-tabs" role="tablist" aria-label="Industries">
+            <button class="app-tab active" data-industry="pharma" role="tab" aria-selected="true">Pharmaceuticals &amp; APIs</button>
+            <button class="app-tab" data-industry="chemicals" role="tab" aria-selected="false">Chemicals &amp; Petrochemicals</button>
+            <button class="app-tab" data-industry="cement" role="tab" aria-selected="false">Cement &amp; Minerals</button>
+            <button class="app-tab" data-industry="food" role="tab" aria-selected="false">Food &amp; Beverage</button>
+            <button class="app-tab" data-industry="power" role="tab" aria-selected="false">Power &amp; Energy</button>
+            <button class="app-tab" data-industry="water" role="tab" aria-selected="false">Water &amp; Effluent Treatment</button>
+          </div>
+
+          <div class="app-detail-card" id="appDetailCard" role="tabpanel">
+            <div class="app-detail-media">
+              <img src="assets/images/app-pharma.jpg" alt="Pharmaceuticals &amp; APIs Filtration" id="appImage" />
+              <span class="app-badge" id="appBadge">Pharmaceuticals &amp; APIs</span>
+            </div>
+            <div class="app-detail-body">
+              <h3 id="appTitle">Pharmaceuticals &amp; APIs</h3>
+              <p id="appDesc">High-purity,lint-free filtration media engineered for sterile processing, API recovery, and fluid bed drying.</p>
+              <div class="app-specs">
+                <strong>Recommended Fabrics &amp; Elements:</strong>
+                <ul id="appList">
+                  <li>Fluid Bed Dryer (F.B.D.) Bags</li>
+                  <li>Centrifuge Filter Press (C.F.)</li>
+                  <li>Sparkler Pads &amp; Paper Filter Pads</li>
+                  <li>Anti-Static &amp; PTFE / Polypropylene Fabrics</li>
+                </ul>
+              </div>
+              <a href="contact.html" class="btn btn-primary" id="appCta">Request Quote for Pharmaceuticals</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/images/logo-4.png" alt="Micron Industrial Fabrics" class="footer-logo" />
+        <p>Your One-Stop Solution for Industrial Filtration Fabrics.</p>
+      </div>
+      <div class="footer-copy">
+        <p>Copyright &copy; 2026 micronindustrialfabrics.com. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
